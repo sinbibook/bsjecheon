@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "version": "1.39.0",
-    "generatedAt": "2026-11-26T05:46:32.407589494Z",
+    "version": "1.40.0",
+    "generatedAt": "2026-11-30T09:40:25.736827604Z",
     "templateType": "trip_d",
     "propertyId": "01a18af7-ed1b-741f-9bbc-ae94512429f5",
     "homepageId": "01a1e72b-8672-7b7f-aa28-15f204b04d8e"
   },
   "property": {
     "id": "01a18af7-ed1b-741f-9bbc-ae94512429f5",
-    "name": "제천 BS제천 펜션",
+    "name": "제천 BS제천 스파 펜션",
     "nameEn": "Jecheon BS Pension",
     "description": "탁 트인 청풍호 리버뷰, 낭만적인 스파·바베큐와 다채로운 수상레저가 함께하는 제천 비에스(BS)펜션 입니다.",
     "subtitle": "",
@@ -22,12 +22,12 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22:00 이후 입실 시 펜션에 미리 연락 주시기 바랍니다. \n※ 퇴실하시기 전 잊으신 물건이 없는지 확인 부탁드리며, 되도록 시설물 및 소모품은 원위치에 정돈해 주십시오.",
-    "usageGuide": "- 객실 내에서는 절대 금연입니다. 지정된 장소를 이용해 주시기 바랍니다.\n- 다른 이용객에게 피해를 줄 수 있는 무분별한 오락, 음주, 고성방가는 삼가주시기 바랍니다.\n- 저희 펜션은 법적으로 미성년자 예약 및 혼숙이 금지되어 있습니다.\n-  미성년자의 예약 및 이용은 숙소 규정에 따라 결정되며 해당 사유로 환불받을 수 없습니다.\n- 다음 이용 고객을 위해 입실, 퇴실 시간을 준수해 주시기 바랍니다.\n- 객실 및 주변 시설 이용 시 시설물의 훼손, 분실에 대한 책임은 투숙객에게 있으며, 손해배상의 책임을 질 수 있습니다.\n- 객실의 안전과 화재예방을 위해 객실 내에서 생선이나 고기 등을 굽는 직화 방식은 허용되지 않으며, 개인적으로 준비해 오는 취사도구(그릴, 숯, 전기/전열기구 등)은 반입이 금지되어 있습니다.\n- 객실 내 육류, 튀김류, 생선류 조리 금지입니다.\n- 음식물 및 기타 쓰레기는 꼭 분리수거해 주시기 바랍니다.\n- 반려동물 동반 불가합니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22:00 이후 입실 시 펜션에 미리 연락 주시기 바랍니다. \n※ 퇴실하시기 전 잊으신 물건이 없는지 확인 부탁드리며, 되도록 시설물 및 소모품은 원위치에 정돈해 주십시오.\n\n[인원추가정보]\n[연령기준]\n- 성인: 2세 이상\n- 아동: 24개월 이상~2세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 20,000원, 유아 무료\n(1박기준/현장결제)\n※ 유아도 인원수에 포함됩니다.\n※ Late check-out(늦은 퇴실)의 경우 별도의 요금이 부과됩니다. (30분당 10,000원/VAT 포함)\n※ 오후 3시 이후 퇴실 시 1박 요금 적용 \n※ 침구 추가 1인 싱글이불셋트(이불+패드+베게1) 10,000원의 요금이 발생됩니다.(현장결제)\n※ 1박 투숙 시 객실 정원수만큼 타올이 제공됩니다. \n※ 연박시 침구류 교체와 청소는 3박부터 가능합니다.\n\n[공용바베큐]\n- 이용 객실: 옥순봉, 옥순대교 객실\n- 이용 장소: 1층 야외 바베큐장\n- 바베큐 형태: 숯불 \n- 제공 구성: 숯+그릴망\n- 이용 요금:  2인 20,000원 / 3인 이상 30,000원 (1박기준/현장결제)\n- 신청: ~19:00\n- 준비 소요시간: 30분 \n- 우천시 : 가능\n- 강풍시 : 가능\n- 동절기 : 가능\n※ 이용 시간 제한 없습니다.\n※ 외부에서 버너, 숯 등 모든화기 반입 금지 : 위반 시 퇴실조치됩니다.\n\n[개별바베큐]\n- 이용 객실: 구담봉 객실\n- 이용 장소: 객실 앞\n- 바베큐 형태: 숯불 \n- 제공 구성: 숯+그릴망\n- 이용 요금:  2인 20,000원 / 3인 이상 30,000원 (1박기준/현장결제)\n- 신청: ~19:00\n- 준비 소요시간: 30분 \n- 우천시 : 가능\n- 강풍시 : 가능\n- 동절기 : 가능\n※ 이용 시간 제한 없습니다.\n※ 외부에서 버너, 숯 등 모든화기 반입 금지 : 위반 시 퇴실조치됩니다.\n\n[스파]\n- 이용 객실: 옥순대교, 옥순봉\n- 스파 형태: 제트스파\n- 수용 인원: 2명\n- 이용 요금: 무료\n- 온도 조절: 가능\n- 입욕제 사용: 불가\n※ 신청 시간은 따로 없으며, 이용 시간 또한 제한 없습니다.\n\n[편의 및 주변 시설]\n- 와이파이:보유\n- 화재감지기: 보유\n- 일산화탄소 감지기 : 보유\n- 엘레베이터: 미보유\n- 넷플릭스: 가능\n※ 개인계정 필요\n- 매점 보유\n\n[주변 여행지]\n\n- 옥순봉 출렁다리 도보 1분 \n- 카약체험장 도보 5분\n- 옥순대교 도보 8분 \n- 청풍호 유람선 차량 20분\n- 제천케이블카 차량 30분 \n- 제천 청풍랜드 차량 40분 \n- 단양역 차량 30분\n- 단양 페러글라이딩 차량 40분\n\n[주차장]\n- 주차장 보유\n- 이용 요금: 무료\n- 주차 대수: 최대 7대(객실 당 제한은 없습니다.)\n- 위치: 펜션 바로 앞\n- 전기차 충전기: 미보유\n※ 출렁다리 바로 앞에 전기차 충전기 있습니다.\n\n[교통편]\n- 옥순봉 출렁다리 주차장으로 진입 후, 팬션 전용 출입구로 들어오시면 됩니다.",
+    "usageGuide": "- 객실 내에서는 절대 금연입니다. 지정된 장소를 이용해 주시기 바랍니다.\n- 다른 이용객에게 피해를 줄 수 있는 무분별한 오락, 음주, 고성방가는 삼가주시기 바랍니다.\n- 저희 펜션은 법적으로 미성년자 예약 및 혼숙이 금지되어 있습니다.\n-  미성년자의 예약 및 이용은 숙소 규정에 따라 결정되며 해당 사유로 환불받을 수 없습니다.\n- 다음 이용 고객을 위해 입실, 퇴실 시간을 준수해 주시기 바랍니다.\n- 객실 및 주변 시설 이용 시 시설물의 훼손, 분실에 대한 책임은 투숙객에게 있으며, 손해배상의 책임을 질 수 있습니다.\n- 객실의 안전과 화재예방을 위해 객실 내에서 생선이나 고기 등을 굽는 직화 방식은 허용되지 않으며, 개인적으로 준비해 오는 취사도구(그릴, 숯, 전기/전열기구 등)은 반입이 금지되어 있습니다.\n- 객실 내 육류, 튀김류, 생선류 조리 금지입니다.\n- 음식물 및 기타 쓰레기는 꼭 분리수거해 주시기 바랍니다.\n- 반려동물 동반 불가합니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22:00 이후 입실 시 펜션에 미리 연락 주시기 바랍니다. \n※ 퇴실하시기 전 잊으신 물건이 없는지 확인 부탁드리며, 되도록 시설물 및 소모품은 원위치에 정돈해 주십시오.\n\n[인원추가정보]\n[연령기준]\n- 성인: 2세 이상\n- 아동: 24개월 이상~2세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 20,000원, 유아 무료\n(1박기준/현장결제)\n※ 유아도 인원수에 포함됩니다.\n※ Late check-out(늦은 퇴실)의 경우 별도의 요금이 부과됩니다. (30분당 10,000원/VAT 포함)\n※ 오후 3시 이후 퇴실 시 1박 요금 적용 \n※ 침구 추가 1인 싱글이불셋트(이불+패드+베게1) 10,000원의 요금이 발생됩니다.(현장결제)\n※ 1박 투숙 시 객실 정원수만큼 타올이 제공됩니다. \n※ 연박시 침구류 교체와 청소는 3박부터 가능합니다.\n\n[공용바베큐]\n- 이용 객실: 옥순봉, 옥순대교 객실\n- 이용 장소: 1층 야외 바베큐장\n- 바베큐 형태: 숯불 \n- 제공 구성: 숯+그릴망\n- 이용 요금:  2인 20,000원 / 3인 이상 30,000원 (1박기준/현장결제)\n- 신청: ~19:00\n- 준비 소요시간: 30분 \n- 우천시 : 가능\n- 강풍시 : 가능\n- 동절기 : 가능\n※ 이용 시간 제한 없습니다.\n※ 외부에서 버너, 숯 등 모든화기 반입 금지 (위반 시 퇴실조치됩니다.)\n\n[개별바베큐]\n- 이용 객실: 구담봉 객실\n- 이용 장소: 객실 앞\n- 바베큐 형태: 숯불 \n- 제공 구성: 숯+그릴망\n- 이용 요금:  2인 20,000원 / 3인 이상 30,000원 (1박기준/현장결제)\n- 신청: ~19:00\n- 준비 소요시간: 30분 \n- 우천시 : 가능\n- 강풍시 : 가능\n- 동절기 : 가능\n※ 이용 시간 제한 없습니다.\n※ 외부에서 버너, 숯 등 모든화기 반입 금지 (위반 시 퇴실조치됩니다.)\n\n[스파]\n- 이용 객실: 옥순대교, 옥순봉\n- 스파 형태: 제트스파\n- 수용 인원: 2명\n- 이용 요금: 무료\n- 이용 시간: 제한없음\n- 신청 시간: 제한없음\n- 온도 조절: 가능\n- 입욕제 사용: 불가\n\n[편의 및 주변 시설]\n- 와이파이:보유\n- 화재감지기: 보유\n- 일산화탄소 감지기 : 보유\n- 엘레베이터: 미보유\n- 넷플릭스: 가능\n※ 개인계정 필요\n\n[매점]\n- 펜션 1층에서 매점 운영\n- 과자, 아이스크림, 음료, 주류 등 판매\n\n[주변 여행지]\n- 옥순봉 출렁다리 도보 1분 \n- 카약체험장 도보 5분\n- 옥순대교 도보 8분 \n- 청풍호 유람선 차량 20분\n- 제천케이블카 차량 30분 \n- 제천 청풍랜드 차량 40분 \n- 단양역 차량 30분\n- 단양 페러글라이딩 차량 40분\n\n[주차장]\n- 주차장 보유\n- 이용 요금: 무료\n- 주차 대수: 최대 7대(객실 당 제한은 없습니다.)\n- 위치: 펜션 바로 앞\n- 전기차 충전기: 미보유\n※ 출렁다리 바로 앞에 전기차 충전기 있습니다.\n\n[교통편]\n- 옥순봉 출렁다리 주차장으로 진입 후, 팬션 전용 출입구로 들어오시면 됩니다.",
     "reservationGuide": "- 객실 내에서는 절대 금연입니다. 지정된 장소를 이용해 주시기 바랍니다.\n- 다른 이용객에게 피해를 줄 수 있는 무분별한 오락, 음주, 고성방가는 삼가주시기 바랍니다.\n- 저희 펜션은 법적으로 미성년자 예약 및 혼숙이 금지되어 있습니다.\n-  미성년자의 예약 및 이용은 숙소 규정에 따라 결정되며 해당 사유로 환불받을 수 없습니다.\n- 다음 이용 고객을 위해 입실, 퇴실 시간을 준수해 주시기 바랍니다.\n- 객실 및 주변 시설 이용 시 시설물의 훼손, 분실에 대한 책임은 투숙객에게 있으며, 손해배상의 책임을 질 수 있습니다.\n- 객실의 안전과 화재예방을 위해 객실 내에서 생선이나 고기 등을 굽는 직화 방식은 허용되지 않으며, 개인적으로 준비해 오는 취사도구(그릴, 숯, 전기/전열기구 등)은 반입이 금지되어 있습니다.\n- 객실 내 육류, 튀김류, 생선류 조리 금지입니다.\n- 음식물 및 기타 쓰레기는 꼭 분리수거해 주시기 바랍니다.\n- 반려동물 동반 불가합니다.",
     "province": "도/시",
     "city": "시/군/구",
     "domain": "bsjecheon.kr",
-    "realtimeBookingId": "https://www.bookingplay.co.kr/booking/1/13789",
+    "realtimeBookingId": "https://booking.naver.com/booking/3/bizes/1782645/items/8241430",
     "ybsId": "75280",
     "tripPropertyId": "13789",
     "partnerType": "distributor_b",
@@ -39,7 +39,8 @@
     ],
     "nearbyAttractions": [
       "강/호수",
-      "수상스포츠"
+      "수상스포츠",
+      "수목원/휴양림"
     ],
     "services": [ ],
     "propertyThemes": [ ],
@@ -116,7 +117,7 @@
         "id": "01a1a5ae-f45b-7794-b657-b0508652c0c5",
         "name": "스파",
         "description": "",
-        "usageGuide": "- 이용 객실: 옥순대교, 옥순봉\n- 스파 형태: 제트스파\n- 수용 인원: 2명\n- 이용 요금: 무료\n- 온도 조절: 가능\n- 입욕제 사용: 불가\n※ 신청 시간은 따로 없으며, 이용 시간 또한 제한 없습니다.",
+        "usageGuide": "- 이용 객실: 옥순대교, 옥순봉\n- 스파 형태: 제트스파\n- 수용 인원: 2명\n- 이용 요금: 무료\n- 이용 시간: 제한없음\n- 신청 시간: 제한없음\n- 온도 조절: 가능\n- 입욕제 사용: 불가",
         "displayOrder": 1,
         "images": [
           {
@@ -149,7 +150,7 @@
         "id": "01a1a5ae-f3bb-7a54-a050-10d5120b307c",
         "name": "개별바베큐",
         "description": "",
-        "usageGuide": "- 이용 객실: 구담봉 객실\n- 이용 장소: 객실 앞\n- 바베큐 형태: 숯불 \n- 제공 구성: 숯+그릴망\n- 이용 요금:  2인 20,000원 / 3인 이상 30,000원 (1박기준/현장결제)\n- 신청: ~19:00\n- 준비 소요시간: 30분 \n- 우천시 : 가능\n- 강풍시 : 가능\n- 동절기 : 가능\n※ 이용 시간 제한 없습니다.\n※ 외부에서 버너, 숯 등 모든화기 반입 금지 : 위반 시 퇴실조치됩니다.",
+        "usageGuide": "- 이용 객실: 구담봉 객실\n- 이용 장소: 객실 앞\n- 바베큐 형태: 숯불 \n- 제공 구성: 숯+그릴망\n- 이용 요금:  2인 20,000원 / 3인 이상 30,000원 (1박기준/현장결제)\n- 신청: ~19:00\n- 준비 소요시간: 30분 \n- 우천시 : 가능\n- 강풍시 : 가능\n- 동절기 : 가능\n※ 이용 시간 제한 없습니다.\n※ 외부에서 버너, 숯 등 모든화기 반입 금지 (위반 시 퇴실조치됩니다.)",
         "displayOrder": 2,
         "images": [
           {
@@ -182,7 +183,7 @@
         "id": "01a1a5ae-f45d-739c-93d3-50359f8d3ee1",
         "name": "공용바베큐",
         "description": "",
-        "usageGuide": "- 이용 객실: 옥순봉, 옥순대교 객실\n- 이용 장소: 1층 야외 바베큐장\n- 바베큐 형태: 숯불 \n- 제공 구성: 숯+그릴망\n- 이용 요금:  2인 20,000원 / 3인 이상 30,000원 (1박기준/현장결제)\n- 신청: ~19:00\n- 준비 소요시간: 30분 \n- 우천시 : 가능\n- 강풍시 : 가능\n- 동절기 : 가능\n※ 이용 시간 제한 없습니다.\n※ 외부에서 버너, 숯 등 모든화기 반입 금지 : 위반 시 퇴실조치됩니다.",
+        "usageGuide": "- 이용 객실: 옥순봉, 옥순대교 객실\n- 이용 장소: 1층 야외 바베큐장\n- 바베큐 형태: 숯불 \n- 제공 구성: 숯+그릴망\n- 이용 요금:  2인 20,000원 / 3인 이상 30,000원 (1박기준/현장결제)\n- 신청: ~19:00\n- 준비 소요시간: 30분 \n- 우천시 : 가능\n- 강풍시 : 가능\n- 동절기 : 가능\n※ 이용 시간 제한 없습니다.\n※ 외부에서 버너, 숯 등 모든화기 반입 금지 (위반 시 퇴실조치됩니다.)",
         "displayOrder": 3,
         "images": [
           {
@@ -231,7 +232,7 @@
         "id": "01a1a5ae-f45c-7195-8a5d-ad7582f3f866",
         "name": "편의 및 주변 시설",
         "description": "",
-        "usageGuide": "- 와이파이:보유\n- 화재감지기: 보유\n- 일산화탄소 감지기 : 보유\n- 엘레베이터: 미보유\n- 넷플릭스: 가능\n※ 개인계정 필요\n- 매점 보유\n\n[주변 여행지]\n\n- 옥순봉 출렁다리 도보 1분 \n- 카약체험장 도보 5분\n- 옥순대교 도보 8분 \n- 청풍호 유람선 차량 20분\n- 제천케이블카 차량 30분 \n- 제천 청풍랜드 차량 40분 \n- 단양역 차량 30분\n- 단양 페러글라이딩 차량 40분",
+        "usageGuide": "- 와이파이:보유\n- 화재감지기: 보유\n- 일산화탄소 감지기 : 보유\n- 엘레베이터: 미보유\n- 넷플릭스: 가능\n※ 개인계정 필요\n\n[매점]\n- 펜션 1층에서 매점 운영\n- 과자, 아이스크림, 음료, 주류 등 판매\n\n[주변 여행지]\n- 옥순봉 출렁다리 도보 1분 \n- 카약체험장 도보 5분\n- 옥순대교 도보 8분 \n- 청풍호 유람선 차량 20분\n- 제천케이블카 차량 30분 \n- 제천 청풍랜드 차량 40분 \n- 단양역 차량 30분\n- 단양 페러글라이딩 차량 40분",
         "displayOrder": 4,
         "images": [
           {
@@ -504,7 +505,7 @@
   "rooms": [
     {
       "id": "01a1a5b0-5960-721f-a0cb-cced69b549b6",
-      "name": "옥순대교(스파)",
+      "name": "옥순대교(스파,청풍호수뷰)",
       "description": "원룸형, 침대룸(킹침대1)+주방1+화장실1\r\n강전망, 14평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,전자레인지,정수기,식탁,드라이기,스파/월풀",
       "roomInfo": "",
       "usageGuide": "",
@@ -575,7 +576,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a21657-5685-763c-bfcc-e794a5b5750f",
+              "id": "01a22b95-6caa-71b0-8903-edf884344f57",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/U69Y8RKSVz4y.jpg",
               "sortOrder": 1,
               "description": "",
@@ -585,7 +586,7 @@
           ],
           "interior": [
             {
-              "id": "01a21657-5685-770e-b1c7-0894d1a99145",
+              "id": "01a22b95-6caa-7504-9472-2394cb1fe10b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/J5jG0YBvmMW2.jpg",
               "sortOrder": 2,
               "description": "",
@@ -593,7 +594,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5685-7879-b7dd-4415b39825b9",
+              "id": "01a22b95-6caa-7e85-819c-dba72556da84",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/0o4YcAZx7fNB.jpg",
               "sortOrder": 3,
               "description": "",
@@ -601,7 +602,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5685-79d1-97b6-da4e4119c57d",
+              "id": "01a22b95-6cab-7051-928b-eaf425c02559",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/D6hlzXjEKvmC.jpg",
               "sortOrder": 4,
               "description": "",
@@ -609,7 +610,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5685-7afe-8404-25b75577e54d",
+              "id": "01a22b95-6cab-732c-a0d5-e9be7ce7fa5d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/7DVdYK3yOlgU.jpg",
               "sortOrder": 5,
               "description": "",
@@ -617,7 +618,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5685-7cc4-8488-f89e66c35646",
+              "id": "01a22b95-6cab-7684-8636-819ed6320d39",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/aLDQtjBbqUXf.jpg",
               "sortOrder": 6,
               "description": "",
@@ -625,7 +626,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5685-7e2d-b1ec-aaf20a8a576c",
+              "id": "01a22b95-6cab-7c03-8ad0-6b2077a713ed",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/2mHXjObPhosg.jpg",
               "sortOrder": 7,
               "description": "",
@@ -633,7 +634,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5685-7ecb-b75c-e56f2d6a45ba",
+              "id": "01a22b95-6cab-7dd8-ba70-ae86696ac34e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/2G7pXWaEwAYt.jpg",
               "sortOrder": 8,
               "description": "",
@@ -641,7 +642,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5686-731f-88f3-8fcbf393037f",
+              "id": "01a22b95-6cac-72a1-8baa-d0b47ed298ce",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/o4RjNA0yOteL.jpg",
               "sortOrder": 9,
               "description": "",
@@ -649,7 +650,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5686-73e6-98d2-9c6765683873",
+              "id": "01a22b95-6cac-7409-95e1-917f745021ed",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/2DVznICcbuka.jpg",
               "sortOrder": 10,
               "description": "",
@@ -657,7 +658,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5686-76be-b26f-a61de34ee3de",
+              "id": "01a22b95-6cac-7a7b-835a-68d68ff05b4c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/1KLzOHydGpx8.jpg",
               "sortOrder": 11,
               "description": "",
@@ -665,7 +666,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5686-775c-ac90-fcbda982795c",
+              "id": "01a22b95-6cac-7be9-83ad-647c1f545703",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/BXfO8SYvjihm.jpg",
               "sortOrder": 12,
               "description": "",
@@ -673,7 +674,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5686-787f-9de5-f15eb5788c80",
+              "id": "01a22b95-6cad-719e-bf40-e315217ec164",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/CEdJ45wo27lG.jpg",
               "sortOrder": 13,
               "description": "",
@@ -681,7 +682,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5686-7992-a3ae-113cbda21f4f",
+              "id": "01a22b95-6cad-74bc-8518-5c3ea0290499",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/kxg3crT0RlyC.jpg",
               "sortOrder": 14,
               "description": "",
@@ -696,7 +697,7 @@
     },
     {
       "id": "01a1a5b0-5d50-7db3-8afb-502445e1455a",
-      "name": "옥순봉(스파)",
+      "name": "옥순봉(스파,청풍호수뷰)",
       "description": "복층형, 침대룸(킹침대1)+주방1+화장실1\r\n강전망, 25평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,전자레인지,정수기,식탁,드라이기,스파/월풀",
       "roomInfo": "",
       "usageGuide": "",
@@ -767,7 +768,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a21657-546a-7e98-b6d0-58a4fc075a81",
+              "id": "01a22b95-6e45-7fb0-933c-8e76ef018bb7",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/9jDn4ITQSKom.jpg",
               "sortOrder": 1,
               "description": "",
@@ -777,7 +778,7 @@
           ],
           "interior": [
             {
-              "id": "01a21657-546b-76d8-af26-c82f09cadbbb",
+              "id": "01a22b95-6e46-731d-987b-bd838c14d3fd",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/GuWKEg7LvpF6.jpg",
               "sortOrder": 2,
               "description": "",
@@ -785,7 +786,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546b-7876-b66d-eb5b33b79fab",
+              "id": "01a22b95-6e46-7574-9aba-1a5818014794",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/N9bh7pBDYXUA.jpg",
               "sortOrder": 3,
               "description": "",
@@ -793,7 +794,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546b-797c-aeee-7cda6f45bd2b",
+              "id": "01a22b95-6e46-7a3c-a488-f8390d1bdc22",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/lzt6qPCh4Hj8.jpg",
               "sortOrder": 4,
               "description": "",
@@ -801,7 +802,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546c-761c-9f8f-a4a682ce0b53",
+              "id": "01a22b95-6e46-7b7a-b535-61a7ffbd7cda",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/6IuHf9VhbD4m.jpg",
               "sortOrder": 5,
               "description": "",
@@ -809,7 +810,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546c-7ff7-9b58-09044b3bb960",
+              "id": "01a22b95-6e46-7e9a-a5a5-bfd2c6660363",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/b3gzxePSIQNl.jpg",
               "sortOrder": 6,
               "description": "",
@@ -817,7 +818,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546d-7442-be91-e3e9538118c4",
+              "id": "01a22b95-6e47-7361-9e30-fe0314637d73",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/uyMSqRJtr14H.jpg",
               "sortOrder": 7,
               "description": "",
@@ -825,7 +826,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546d-768c-b401-9ba12c96e858",
+              "id": "01a22b95-6e47-7651-8d3f-cf001a48376c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/tCf827BsJmIN.jpg",
               "sortOrder": 8,
               "description": "",
@@ -833,7 +834,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546d-7926-943d-714b47705d42",
+              "id": "01a22b95-6e47-7973-aa5e-022d2e78d57f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/OV6rlkWyz3tB.jpg",
               "sortOrder": 9,
               "description": "",
@@ -841,7 +842,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546d-7984-9f29-f24b0dfa388b",
+              "id": "01a22b95-6e47-7a99-b19e-e0f226f88b7b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/WQyHlr6Tw3LB.jpg",
               "sortOrder": 10,
               "description": "",
@@ -849,7 +850,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546d-7cdf-9167-532fdcb0ba10",
+              "id": "01a22b95-6e48-71a3-b7d3-600d8e5ce601",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/XNa7iEqzJWxT.jpg",
               "sortOrder": 11,
               "description": "",
@@ -857,7 +858,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546d-7e98-9eed-fd89651a45ef",
+              "id": "01a22b95-6e48-7454-9ad6-c921907e158f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/4620xSKjMuom.jpg",
               "sortOrder": 12,
               "description": "",
@@ -865,7 +866,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546e-70ac-bed5-4bb010b2704b",
+              "id": "01a22b95-6e48-78a7-8cb9-d15282dc9925",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/CG9Omi0ltc8r.jpg",
               "sortOrder": 13,
               "description": "",
@@ -873,7 +874,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546e-7178-9135-8ffa856851d5",
+              "id": "01a22b95-6e48-7a23-9cf0-c9e520633e0f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/grbKUpk7yXZD.jpg",
               "sortOrder": 14,
               "description": "",
@@ -881,7 +882,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546e-72ff-983a-cc03cfacf055",
+              "id": "01a22b95-6e48-7d70-8b9f-1ff0f9cfc9cb",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/gjk9xuMsF7TC.jpg",
               "sortOrder": 15,
               "description": "",
@@ -889,7 +890,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546e-754f-8bca-8b7c9d204b77",
+              "id": "01a22b95-6e48-7fea-b41d-24e0eed0ad38",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/f6m9HNI0Ekb3.jpg",
               "sortOrder": 16,
               "description": "",
@@ -897,7 +898,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546e-7695-b29e-6c6d26a8f1de",
+              "id": "01a22b95-6e49-710c-8e36-50d98aed98a8",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/nVXfMpHSGWzu.jpg",
               "sortOrder": 17,
               "description": "",
@@ -905,7 +906,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-546e-7722-90ba-06c06427a089",
+              "id": "01a22b95-6e49-7484-8278-d67a2843334b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/ysdIOX9W8QmP.jpg",
               "sortOrder": 18,
               "description": "",
@@ -920,7 +921,7 @@
     },
     {
       "id": "01a1a5b0-60af-71a4-aebc-0798682e05be",
-      "name": "구담봉(개별바베큐)",
+      "name": "구담봉(청풍호수뷰,개별바베큐)",
       "description": "복층형, 거실1+침대룸(킹침대1)+침대룸(킹침대1)+주방1+화장실2+개별바비큐\r\n강전망, 33평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,전자레인지,정수기,식탁,빔프로젝트,커피포트,세면도구,화장대,드라이기,개별바비큐",
       "roomInfo": "",
       "usageGuide": "",
@@ -1009,7 +1010,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a21657-5700-75fe-b10f-261b193cb58b",
+              "id": "01a22b95-6da1-78d8-9de1-7beeb81589f5",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/N8RmZ2jMQFut.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1019,7 +1020,7 @@
           ],
           "interior": [
             {
-              "id": "01a21657-5700-77e6-858f-9c5322ad0f5b",
+              "id": "01a22b95-6da1-7d15-9abe-55ed341adaca",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/RYqCl0hixeuF.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1027,7 +1028,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5700-7903-803b-f00e956231d4",
+              "id": "01a22b95-6da1-7e5c-bad8-cd3540b07ded",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/3pawWntURC0v.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1035,7 +1036,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5700-7d96-8ef0-b12de1cccc73",
+              "id": "01a22b95-6da2-7079-8041-27a12d82499f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/cAE3pG7WProq.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1043,7 +1044,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5700-7ef9-bbf8-815e750e6b61",
+              "id": "01a22b95-6da2-7253-a580-fa634590d68b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/2FU1EO6jPT9e.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1051,7 +1052,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5701-7130-a42c-10b6aa8fc79a",
+              "id": "01a22b95-6da2-748a-90fd-5c196454d8ce",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/rNpusy8MSi5H.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1059,7 +1060,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5701-73bd-83ff-a1738c111133",
+              "id": "01a22b95-6da2-7c23-903a-9ec778920268",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/BFismp5D4vM0.jpg",
               "sortOrder": 7,
               "description": "",
@@ -1067,7 +1068,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5701-7451-91ad-729a480e65cd",
+              "id": "01a22b95-6da2-7de9-a539-9b5d90bbc933",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/bPNMwjUK4QDr.jpg",
               "sortOrder": 8,
               "description": "",
@@ -1075,7 +1076,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5701-772c-adb2-3d8dfb49dd10",
+              "id": "01a22b95-6da3-72d9-8c53-b99494fc1d21",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/qXaYitSus5C9.jpg",
               "sortOrder": 9,
               "description": "",
@@ -1083,7 +1084,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5701-780f-af7d-5ac1a6f04f1c",
+              "id": "01a22b95-6da3-74ac-b551-cb502f5b9125",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/LGx347udNeKF.jpg",
               "sortOrder": 10,
               "description": "",
@@ -1091,7 +1092,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5701-7973-b092-8ee1670e38ee",
+              "id": "01a22b95-6da3-7864-bf30-a718de702412",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/IrNwO5npU6CE.jpg",
               "sortOrder": 11,
               "description": "",
@@ -1099,7 +1100,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5701-7b61-969d-a8b49ecbfe59",
+              "id": "01a22b95-6da3-7c01-a177-9a176e6d9a1e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/5SLlpqx4b1yc.jpg",
               "sortOrder": 13,
               "description": "",
@@ -1107,7 +1108,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5701-7e0b-8f03-c4a71c3e6c4d",
+              "id": "01a22b95-6da3-7e0a-9840-a2f347c0857d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/DC4lRo8bHzAS.jpg",
               "sortOrder": 14,
               "description": "",
@@ -1115,7 +1116,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5701-7ff7-9deb-173e80ac9de0",
+              "id": "01a22b95-6da4-7043-a8ff-b162d8ed3acf",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/dhfNoptEJG6O.jpg",
               "sortOrder": 15,
               "description": "",
@@ -1123,7 +1124,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5702-7097-a4a6-52be99859ea1",
+              "id": "01a22b95-6da4-71cb-9224-00cd1aa1cb5e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/gAhx1NzZklB0.jpg",
               "sortOrder": 16,
               "description": "",
@@ -1131,7 +1132,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5702-7308-bcdf-e8017d76ef11",
+              "id": "01a22b95-6da4-74e4-81b8-cbe587f56c87",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/6e4mzEqPCnRh.jpg",
               "sortOrder": 17,
               "description": "",
@@ -1139,7 +1140,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5702-7492-9789-60a9a9b89fcb",
+              "id": "01a22b95-6dba-76c8-b025-54d41ae0169d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/FhGy7HTvpmkl.jpg",
               "sortOrder": 18,
               "description": "",
@@ -1147,7 +1148,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5702-75a1-916b-5cf07c8fb952",
+              "id": "01a22b95-6dbb-712e-9992-75f03f2ea2fb",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/0DueLW516bcO.jpg",
               "sortOrder": 19,
               "description": "",
@@ -1155,7 +1156,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5702-7911-9860-190cbd264ff4",
+              "id": "01a22b95-6dbb-7336-8de5-4789a723c5ce",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/yADUlcf9eovm.jpg",
               "sortOrder": 20,
               "description": "",
@@ -1163,7 +1164,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5702-7c89-a05a-4701d7651df1",
+              "id": "01a22b95-6dbb-768c-90cc-725ca76ea52c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/EXFSg9w5K3Tf.jpg",
               "sortOrder": 21,
               "description": "",
@@ -1171,7 +1172,7 @@
               "blockId": null
             },
             {
-              "id": "01a21657-5702-7f32-8119-fdb9a4623687",
+              "id": "01a22b95-6dbb-7dba-8484-3f8aa048b13d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/16/pHV5okdOIuCS.jpg",
               "sortOrder": 22,
               "description": "",
@@ -1346,7 +1347,7 @@
                 "images": [ ],
                 "videos": [ ],
                 "mediaType": "image",
-                "description": "간직하고 싶은 소중한 추억을 만들고 싶은 날 모든 순간이 소중해 집니다.\n편안함과 즐거움,아름다움이 함께하는\n제천 BS제천 펜션에서 행복한 추억을 만들어가세요."
+                "description": "간직하고 싶은 소중한 추억을 만들고 싶은 날 모든 순간이 소중해 집니다.\n편안함과 즐거움,아름다움이 함께하는\n제천 BS제천 스파 펜션에서 행복한 추억을 만들어가세요."
               },
               "essence": {
                 "title": "A slow morning by the lake",
@@ -1362,7 +1363,7 @@
                 ],
                 "videos": [ ],
                 "mediaType": "image",
-                "description": "청풍호의 잔잔한 물결이 눈앞에 펼쳐지는 제천 BS제천 펜션에서\n따뜻한 아침을 맞이해보세요.\n\n바람이 불 때마다 호수에 비친 산 그림자가 가볍게 흔들립니다.\n테라스에 앉아 그 풍경을 천천히 눈에 담아보세요."
+                "description": "청풍호의 잔잔한 물결이 눈앞에 펼쳐지는 제천 BS제천 스파 펜션에서\n따뜻한 아침을 맞이해보세요.\n\n바람이 불 때마다 호수에 비친 산 그림자가 가볍게 흔들립니다.\n테라스에 앉아 그 풍경을 천천히 눈에 담아보세요."
               },
               "gallery": {
                 "title": "",
@@ -1669,7 +1670,7 @@
         "color": null
       },
       "property": {
-        "name": "제천 BS제천 펜션",
+        "name": "제천 BS제천 스파 펜션",
         "images": [
           {
             "id": "01a1e80b-7fc9-7935-a9dc-327596e9c151",
