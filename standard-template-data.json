@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.40.0",
-    "generatedAt": "2026-11-30T09:40:25.736827604Z",
+    "version": "1.41.0",
+    "generatedAt": "2026-11-30T09:52:22.605140042Z",
     "templateType": "trip_d",
     "propertyId": "01a18af7-ed1b-741f-9bbc-ae94512429f5",
     "homepageId": "01a1e72b-8672-7b7f-aa28-15f204b04d8e"
@@ -27,7 +27,7 @@
     "province": "도/시",
     "city": "시/군/구",
     "domain": "bsjecheon.kr",
-    "realtimeBookingId": "https://booking.naver.com/booking/3/bizes/1782645/items/8241430",
+    "realtimeBookingId": "https://booking.naver.com/booking/3/bizes/1782645",
     "ybsId": "75280",
     "tripPropertyId": "13789",
     "partnerType": "distributor_b",
